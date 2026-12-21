@@ -61,7 +61,7 @@
     </PackageReference>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <!-- YAML frontmatter: low-level Parser API keeps timestamps as strings. -->
-    <PackageReference Include="YamlDotNet" Version="16.3.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
     <!-- Markdown rendering for the task description (incl. code blocks). -->
     <PackageReference Include="Markdig" Version="0.41.3" />
     <!-- Libsodium for the optional server backend: the data is encrypted on this computer.
